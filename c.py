@@ -1,2 +1,1 @@
-test_c
-add new line
+file_c
